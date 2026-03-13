@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compound Interst Calculator</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h3 class="pageHeading">Compound Interest Calculator</h3>
+    <div class="container">
+
+        <div class="formLabels">
+        <label for="principleAmount">Principle Amount (in INR)</label>
+        <input id="input" class="principleAmountInput" type="number" id="principleAmount">
+
+        <label for="interestRate">Interest Rate (in %)</label>
+        <input id="input" class="interestRateInput" type="number" id="interestRate">
+
+        <label for="noOfYears">Year Limit</label>
+        <input id="input" class="noOfYearsInput" type="number" id="noOfYears">
+        </div>
+
+        <button class="submitBtn" onclick="calculate()">Submit</button>
+        <p class="totalPriceLabel">Total Price : <span id="totalPrice">0.00 INR</span></p>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
