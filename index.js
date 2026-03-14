@@ -1,12 +1,12 @@
          
 let totalPrice = 0;
 
-function calculate() {
+const principleAmountInput = document.querySelector('.principleAmountInput');
+const interestRateInput = document.querySelector('.interestRateInput');
+const noOfYearsInput = document.querySelector('.noOfYearsInput');
+const totalPriceInput = document.querySelector('#totalPrice');
 
-    const principleAmountInput = document.querySelector('.principleAmountInput');
-    const interestRateInput = document.querySelector('.interestRateInput');
-    const noOfYearsInput = document.querySelector('.noOfYearsInput');
-    const totalPriceInput = document.querySelector('#totalPrice');
+function calculate() {
 
     const principleAmount = Number(principleAmountInput.value);
     const interestRate = Number(interestRateInput.value);
@@ -21,4 +21,12 @@ function calculate() {
 
         window.alert('Oops ! , Please enter the Valid Numeber');
     }
+}
+
+function clearData() {
+
+    principleAmountInput.value = '';
+    interestRateInput.value = '';
+    noOfYearsInput.value = '';
+    totalPriceInput.innerHTML = `0.00 INR`;
 }

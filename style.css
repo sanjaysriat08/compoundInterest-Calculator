@@ -39,7 +39,7 @@ body{
 
     width: 80px;
     padding:10px 15px;
-    margin-left: 270px;
+    margin-left: 220px;
     margin-top: 20px;
     background-color: rgb(62, 62, 62);
     color: white;
@@ -50,6 +50,25 @@ body{
 }
 
 .submitBtn.submitBtn:hover {
+
+    background-color: rgba(68, 68, 68, 0.774);
+}
+
+.clearBtn {
+
+    width: 80px;
+    padding:10px 15px;
+    margin-left: 10px;
+    margin-top: -80px;
+    background-color: rgb(62, 62, 62);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.clearBtn:hover {
 
     background-color: rgba(68, 68, 68, 0.774);
 }
